@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\temp\\Joel-BZT\\Pr\u00FCfungsaufgabe_4\\Pr-fungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E947F850-2D26-48B2-81ED-9860265CF813}|Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4.csproj|c:\\temp\\joel-bzt\\pr\u00FCfungsaufgabe_4\\pr-fungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\components\\pages\\multimedia.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E947F850-2D26-48B2-81ED-9860265CF813}|Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4.csproj|solutionrelative:pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\components\\pages\\multimedia.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E947F850-2D26-48B2-81ED-9860265CF813}|Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4.csproj|c:\\temp\\joel-bzt\\pr\u00FCfungsaufgabe_4\\pr-fungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E947F850-2D26-48B2-81ED-9860265CF813}|Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4.csproj|solutionrelative:pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E947F850-2D26-48B2-81ED-9860265CF813}|Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4.csproj|c:\\temp\\joel-bzt\\pr\u00FCfungsaufgabe_4\\pr-fungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E947F850-2D26-48B2-81ED-9860265CF813}|Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4.csproj|solutionrelative:pr\u00FCfungsaufgabe_4\\pr\u00FCfungsaufgabe_4\\models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfungsaufgabe_4\\Pr-fungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfungsaufgabe_4\\Pr-fungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Layout\\NavMenu.razor*",
+              "RelativeToolTip": "Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Layout\\NavMenu.razor*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:50:32.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Multimedia.razor",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfungsaufgabe_4\\Pr-fungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Pages\\Multimedia.razor",
+              "RelativeDocumentMoniker": "Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Pages\\Multimedia.razor",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfungsaufgabe_4\\Pr-fungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Pages\\Multimedia.razor*",
+              "RelativeToolTip": "Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Components\\Pages\\Multimedia.razor*",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAswJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:50:29.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfungsaufgabe_4\\Pr-fungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Models\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Models\\MyDbContext.cs",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfungsaufgabe_4\\Pr-fungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Models\\MyDbContext.cs",
+              "RelativeToolTip": "Pr\u00FCfungsaufgabe_4\\Pr\u00FCfungsaufgabe_4\\Models\\MyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:48:53.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

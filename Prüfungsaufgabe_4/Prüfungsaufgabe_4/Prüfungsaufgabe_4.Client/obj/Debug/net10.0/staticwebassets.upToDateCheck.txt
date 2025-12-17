@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+C:\temp\Joel-BZT\Prüfungsaufgabe_4\Pr-fungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4.Client\wwwroot\appsettings.Development.json
+C:\temp\Joel-BZT\Prüfungsaufgabe_4\Pr-fungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4.Client\wwwroot\appsettings.json

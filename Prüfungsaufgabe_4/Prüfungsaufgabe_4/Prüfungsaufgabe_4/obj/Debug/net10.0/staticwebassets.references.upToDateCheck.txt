@@ -1,0 +1,2 @@
+C:\temp\Joel-BZT\Prüfungsaufgabe_4\Pr-fungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\temp\Joel-BZT\Prüfungsaufgabe_4\Pr-fungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4\Prüfungsaufgabe_4.Client\obj\Debug\net10.0\staticwebassets.build.json

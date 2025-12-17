@@ -1,0 +1,146 @@
+﻿@page "/Multimedia"
+@rendermode InteractiveServer
+
+@using Microsoft.EntityFrameworkCore
+
+<h3>Multimedia – CRUD</h3>
+
+<hr />
+
+<div class="mb-3">
+    <h5>@(isEdit ? "Multimedia bearbeiten" : "Neues Multimedia anlegen")</h5>
+
+    <div class="mb-2">
+        <label>Titel</label>
+        <input class="form-control" @bind="editModel.Titel" />
+    </div>
+
+    <div class="mb-2">
+        <label>Preis</label>
+        <input class="form-control" type="number" step="0.01" @bind="editModel.Preis" />
+    </div>
+
+    <button class="btn btn-primary me-2" @onclick="SaveAsync">
+        @(isEdit ? "Ändern" : "Speichern")
+    </button>
+
+    @if (isEdit)
+    {
+        <button class="btn btn-secondary" @onclick="CancelEdit">Abbrechen</button>
+    }
+</div>
+
+<hr />
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Titel</th>
+            <th>Preis</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var m in list)
+        {
+            <tr>
+                <td>@m.MultimediaId</td>
+                <td>@m.Titel</td>
+                <td>@m.Preis</td>
+                <td>
+                    <button class="btn btn-sm btn-warning me-1" @onclick="() => StartEdit(m)">Edit</button>
+                    <button class="btn btn-sm btn-danger" @onclick="() => DeleteAsync(m.MultimediaId)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+
+    private Prüfungsaufgabe_4.Models.MyDbContext db =
+        new Prüfungsaufgabe_4.Models.MyDbContext();
+
+    private List<Prüfungsaufgabe_4.Models.Multimedium> list = new();
+    private Prüfungsaufgabe_4.Models.Multimedium editModel = new();
+    private bool isEdit = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadAsync();
+    }
+
+    private async Task LoadAsync()
+    {
+        list = await db.Set<Prüfungsaufgabe_4.Models.Multimedium>()
+                       .AsNoTracking()
+                       .OrderBy(m => m.MultimediaId)
+                       .ToListAsync();
+    }
+
+    private void StartEdit(Prüfungsaufgabe_4.Models.Multimedium source)
+    {
+        editModel = new Prüfungsaufgabe_4.Models.Multimedium
+        {
+            MultimediaId = source.MultimediaId,
+            Titel = source.Titel,
+            Preis = source.Preis
+        };
+
+        isEdit = true;
+    }
+
+    private void CancelEdit()
+    {
+        editModel = new Prüfungsaufgabe_4.Models.Multimedium();
+        isEdit = false;
+    }
+
+    private async Task SaveAsync()
+    {
+        db.ChangeTracker.Clear();
+
+        if (isEdit)
+        {
+            var entity = new Prüfungsaufgabe_4.Models.Multimedium
+            {
+                MultimediaId = editModel.MultimediaId,
+                Titel = editModel.Titel,
+                Preis = editModel.Preis
+            };
+
+            db.Attach(entity);
+            db.Entry(entity).State = EntityState.Modified;
+        }
+        else
+        {
+            await db.Set<Prüfungsaufgabe_4.Models.Multimedium>().AddAsync(
+                new Prüfungsaufgabe_4.Models.Multimedium
+                {
+                    Titel = editModel.Titel,
+                    Preis = editModel.Preis
+                });
+        }
+
+        await db.SaveChangesAsync();
+
+        editModel = new Prüfungsaufgabe_4.Models.Multimedium();
+        isEdit = false;
+
+        await LoadAsync();
+    }
+
+    private async Task DeleteAsync(int id)
+    {
+        db.ChangeTracker.Clear();
+
+        var entity = new Prüfungsaufgabe_4.Models.Multimedium { MultimediaId = id };
+
+        db.Attach(entity);
+        db.Remove(entity);
+
+        await db.SaveChangesAsync();
+        await LoadAsync();
+    }
+}
